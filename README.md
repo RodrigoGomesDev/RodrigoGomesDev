@@ -1,6 +1,8 @@
 # Hi, I'm Rodrigo Gomes 👋
 
-Full Stack Developer based in São Paulo, Brazil. I build web applications end to end, from the database and APIs to the interface, mostly with **TypeScript, React, Next.js and Node.js**.
+Full Stack Developer based in São Paulo, Brazil. I build web applications and data-driven systems end to end, from data pipelines and APIs to the interface, mostly with **TypeScript, React, Next.js, Node.js and PostgreSQL**, and I use AI to speed up workflows and development.
+
+Currently a **Data Engineer**, building data platforms that integrate hundreds of public sources and process close to a billion records.
 
 - 🌐 Portfolio: [rodrigogomesdev-com.vercel.app](https://rodrigogomesdev-com.vercel.app)
 - 💼 LinkedIn: [in/rodrigogomesdev](https://www.linkedin.com/in/rodrigogomesdev/)
@@ -8,11 +10,12 @@ Full Stack Developer based in São Paulo, Brazil. I build web applications end t
 
 ## Tech stack
 
-**Languages:** TypeScript · JavaScript · PHP · Python · SQL
-**Front-end:** React · Next.js · Tailwind CSS · Sass · Redux · TanStack Query
-**Back-end:** Node.js · Laravel · Supabase · REST APIs
-**Databases:** PostgreSQL · MySQL · MongoDB
-**Tools:** Git · Vercel · Figma
+**Languages:** TypeScript · JavaScript · C# (.NET) · SQL · PHP · Python
+**Front-end:** React · Next.js · Tailwind CSS · tRPC · React Query · Zustand · Storybook
+**Back-end:** Node.js · NestJS · Supabase · REST APIs · OAuth 2.0 / JWT
+**Data:** PostgreSQL · DuckDB · MotherDuck · ETL pipelines
+**Cloud & DevOps:** AWS · Docker · Kubernetes · ArgoCD · GitHub Actions · GitLab CI · Vercel
+**Testing:** Jest · Vitest · Playwright
 
 ## Featured projects
 
