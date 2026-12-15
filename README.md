@@ -8,6 +8,17 @@ Currently a **Data Engineer**, building data platforms that integrate hundreds o
 - 💼 LinkedIn: [in/rodrigogomesdev](https://www.linkedin.com/in/rodrigogomesdev/)
 - 📫 E-mail: [rodrigogomessims@gmail.com](mailto:rodrigogomessims@gmail.com)
 
+## Featured projects
+
+Built from scratch to understand how the tools I use every day work inside. Everything runs in the browser.
+
+| Project | What it is | |
+| --- | --- | --- |
+| [**tinysql**](https://github.com/RodrigoGomesDev/tinysql) | SQL engine in TypeScript: parser, planner, optimizer (predicate pushdown, hash joins) and executor. Query your own CSVs. | [demo](https://rodrigogomesdev.github.io/tinysql/) |
+| [**kiwi-lang**](https://github.com/RodrigoGomesDev/kiwi-lang) | Statically typed language that compiles to WebAssembly, emitting the `.wasm` binary byte by byte. | [demo](https://rodrigogomesdev.github.io/kiwi-lang/) |
+| [**regex-automata**](https://github.com/RodrigoGomesDev/regex-automata) | Regex → Thompson NFA → DFA → minimal DFA, with step-by-step matching animation. | [demo](https://rodrigogomesdev.github.io/regex-automata/) |
+| [**json2types**](https://github.com/RodrigoGomesDev/json2types) | JSON samples → TypeScript types and Zod schemas, inferring optional fields, unions and enums. | [demo](https://rodrigogomesdev.github.io/json2types/) |
+
 ## Tech stack
 
 **Languages:** TypeScript · JavaScript · C# (.NET) · SQL · PHP · Python
