@@ -12,7 +12,7 @@ Full Stack Developer based in São Paulo, Brazil. I build web applications end t
 **Front-end:** React · Next.js · Tailwind CSS · Sass · Redux · TanStack Query
 **Back-end:** Node.js · Laravel · Supabase · REST APIs
 **Databases:** PostgreSQL · MySQL · MongoDB
-**Tools:** Git · Vercel · Figma · Docker
+**Tools:** Git · Vercel · Figma
 
 ## Featured projects
 
