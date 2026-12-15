@@ -16,10 +16,3 @@ Currently a **Data Engineer**, building data platforms that integrate hundreds o
 **Data:** PostgreSQL · DuckDB · MotherDuck · ETL pipelines
 **Cloud & DevOps:** AWS · Docker · Kubernetes · ArgoCD · GitHub Actions · GitLab CI · Vercel
 **Testing:** Jest · Vitest · Playwright
-
-## Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [rodrigogomesdev.com](https://github.com/RodrigoGomesDev/rodrigogomesdev.com) | My personal portfolio, in Portuguese, English and Spanish | Next.js · Tailwind · GSAP |
-| [Museu do Ipiranga](https://github.com/RodrigoGomesDev/TCC-museu-ipiranga) | Multilingual website concept for the Museu do Ipiranga (technical school final project) | React · Material UI · react-intl |
