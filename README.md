@@ -10,7 +10,7 @@ Currently a **Data Engineer**, building data platforms that integrate hundreds o
 
 ## Featured projects
 
-Built from scratch to understand how the tools I use every day work inside. Everything runs in the browser.
+Built from scratch to understand how the tools I use every day work inside. Each one has a live demo.
 
 | Project | What it is | |
 | --- | --- | --- |
