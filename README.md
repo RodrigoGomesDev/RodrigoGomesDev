@@ -2,7 +2,7 @@
 
 AI Engineer focused on applying AI to data, based in São Paulo, Brazil. I work on getting structured data out of messy sources, answering questions over databases in plain language, and measuring the quality and cost of LLM pipelines. My background is data engineering and full-stack development with **TypeScript, Python, Node.js, React and PostgreSQL**.
 
-Today I work as a **Data Engineer**, running a data platform with more than 130 public sources and close to a billion records, where I added LLMs and web search to the matching pipeline.
+Since 2023 I have worked as a contractor for several companies. On one of those contracts, as a **Data Engineer**, I ran a data platform with more than 130 public sources and close to a billion records, and added LLMs and web search to the matching pipeline.
 
 [Portfolio](https://rodrigogomesdev-com.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rodrigogomesdev/) · [Email](mailto:rodrigogomessims@gmail.com)
 
